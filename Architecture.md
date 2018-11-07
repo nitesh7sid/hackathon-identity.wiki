@@ -9,9 +9,13 @@ Buy + Sell Journey
 * How can we share verified identity among parties throughout the process
 
 # Proposed Solution
-Land Registry runs oracle identity node to issue JWT style identity tokens and supplies as an API to stakeholders across the current work in progress Buy + Sell Journey 
 
-# Use Case Example
+- Land registry receives identification stakeholders in form of JSON web tokens (JWT);
+- A transaction is started;
+- The land registry oracle validates each token against tampering and against each issuer and the tokens are recorded on DLT;
+- Now we can continue the buy + sell journey with all identities validated.
+
+# Use Case Example (needs revision)
 * A buyer wants to buy a home.
 * Buyer goes to a mortgage bank to assess their buying capacity. 
 * Mortgage bank conducts KYC / AML using Land Registry compliant standards found in the oracle identity node API 
