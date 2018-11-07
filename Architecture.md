@@ -10,7 +10,7 @@ Buy + Sell Journey
 
 # Proposed Solution
 
-- Land registry receives identification stakeholders in form of JSON web tokens (JWT);
+- Land registry receives identification from stakeholders in form of JSON web tokens (JWT);
 - A transaction is started;
 - The land registry oracle validates each token against tampering and against each issuer and the tokens are recorded on DLT;
 - Now we can continue the buy + sell journey with all identities validated.
